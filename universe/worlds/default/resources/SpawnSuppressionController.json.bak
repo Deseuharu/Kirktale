@@ -1,0 +1,12 @@
+{
+  "SpawnSuppressorMap": {
+    "6c293c47-cc25-3ecf-8e39-a08be8018119": {
+      "Position": {
+        "X": -2194.0,
+        "Y": 112.0,
+        "Z": 234.0
+      },
+      "Suppression": "Spawn_Camp"
+    }
+  }
+}
